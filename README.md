@@ -10,7 +10,7 @@ Small educational **CPU ray tracer** written in **C++**. Renders simple scenes (
 - Camera, rays, basic geometry (e.g., spheres/planes)
 - Simple materials (Lambertian/diffuse, reflective metal)
 - Recursive ray bounces (limited depth)
-- Image output (PPM/PNG depending on your code)
+- Image output (PPM/PNG)
 
 > You can extend this with dielectric/glass, BVH, textures, etc., later.
 
