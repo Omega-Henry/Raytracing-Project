@@ -1,0 +1,3 @@
+/home/noe/Desktop/Programmin_School/objektorientierte-programmierung-cpp/Praktikum/06_GlobalIllumination/Starter/build/CMakeFiles/06_GlobalIllumination.dir
+/home/noe/Desktop/Programmin_School/objektorientierte-programmierung-cpp/Praktikum/06_GlobalIllumination/Starter/build/CMakeFiles/edit_cache.dir
+/home/noe/Desktop/Programmin_School/objektorientierte-programmierung-cpp/Praktikum/06_GlobalIllumination/Starter/build/CMakeFiles/rebuild_cache.dir
